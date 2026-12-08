@@ -13,13 +13,13 @@ const questions = [
   {
     q: "Anda menerima pesan suara dari “Mama”. Suaranya terdengar menangis dan meminta Anda segera mentransfer Rp5&nbsp;juta ke rekening baru. Apa yang sebaiknya Anda lakukan?",
     options: [
-      "Langsung mentransfer uang, karena suaranya terdengar persis seperti suara Mama.",
+      "Langsung mentransfer uang karena suaranya terdengar persis seperti suara Mama.",
       "Menelepon Mama di nomor yang biasa atau menanyakan kata sandi keluarga.",
       "Meminta pengirim mengirim foto KTP Mama untuk membuktikan identitasnya.",
-      "Membalas pesan itu dan meminta Mama menjelaskan masalahnya lebih dulu."
+      "Membalas pesan itu dan meminta Mama menjelaskan masalahnya lebih dahulu."
     ],
     answer: 1,
-    explain: "AI dapat meniru suara seseorang dari video yang diunggah di media sosial, dan foto KTP juga bisa dicuri. Selalu periksa melalui saluran lain sebelum mentransfer uang."
+    explain: "AI dapat meniru suara seseorang dari video yang diunggah di media sosial, dan foto KTP juga dapat dicuri. Selalu periksa melalui saluran lain sebelum mentransfer uang."
   },
   {
     q: "Sebuah video menampilkan Presiden yang mengumumkan bantuan uang tunai. Untuk menerimanya, Anda harus membayar biaya administrasi terlebih dahulu. Apa tanda bahaya terbesarnya?",
@@ -49,10 +49,10 @@ const questions = [
       "Membagikannya ke grup lain agar lebih banyak orang mengetahuinya.",
       "Membalas di grup dengan pendapat pribadi tentang calon tersebut.",
       "Mempercayainya karena video itu sudah ditonton jutaan orang.",
-      "Tidak membagikannya dan memeriksanya dulu di cekfakta.com."
+      "Tidak membagikannya dan memeriksanya di cekfakta.com."
     ],
     answer: 3,
-    explain: "Menjelang pemilu, <em>deepfake</em> dapat dipakai untuk memengaruhi pilihan masyarakat. Video yang viral belum tentu benar, jadi periksa terlebih dahulu sebelum membagikan."
+    explain: "Menjelang pemilu, <em>deepfake</em> dapat dipakai untuk memengaruhi pilihan masyarakat. Video yang viral belum tentu benar sehingga perlu diperiksa sebelum dibagikan."
   },
   {
     q: "Foto seorang teman Anda diubah dengan AI menjadi foto tidak senonoh, lalu dikirim ke grup obrolan. Apa tindakan yang benar?",

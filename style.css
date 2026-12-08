@@ -349,6 +349,12 @@ a { color: var(--merah-tua); }
 
 .letters h4 { margin-bottom: 6px; }
 .letters p { font-size: 0.975rem; }
+.letters .letter-def {
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--tinta-2);
+}
 
 .letters-athg { border-top: 1px solid var(--garis); }
 .letters-athg li { padding: 22px 22px 6px; border-left: 1px solid var(--garis); }
@@ -384,6 +390,7 @@ a { color: var(--merah-tua); }
 }
 
 .bridge { margin-top: 44px; font-weight: 600; }
+.data-note { margin-top: 20px; font-size: 0.95rem; color: var(--tinta-2); }
 
 /* ---------- 2. Sejarah ---------- */
 .history-grid {
@@ -943,11 +950,12 @@ a { color: var(--merah-tua); }
   .letters { grid-template-columns: repeat(4, 1fr); }
   .pillars,
   .impacts { grid-template-columns: repeat(3, 1fr); }
-  .letters-athg li:nth-child(n) { padding: 12pt 10pt 4pt; border-top: 0; border-left: 1px solid var(--garis); }
-  .letters-athg li:first-child { padding-left: 0; border-left: 0; }
+  .letters-athg { grid-template-columns: 1fr 1fr; column-gap: 24pt; border-top: 0; }
+  .letters-athg li:nth-child(n) { padding: 10pt 0 4pt; border-left: 0; border-top: 1px solid var(--garis); }
   .jaga-card { padding: 12pt; }
 
   .print-only { display: block; }
+  .no-print { display: none; }
 
   .timeline summary { break-inside: avoid; break-after: avoid; }
   .works-cited { font-size: 9pt; }
