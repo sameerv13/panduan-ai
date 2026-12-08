@@ -13,21 +13,21 @@ const questions = [
   {
     q: "Anda menerima pesan suara dari “Mama”. Suaranya terdengar menangis dan meminta Anda segera mentransfer Rp5&nbsp;juta ke rekening baru. Apa yang sebaiknya Anda lakukan?",
     options: [
-      "Langsung mentransfer uang, karena itu jelas suara Mama.",
+      "Langsung mentransfer uang, karena suaranya terdengar persis seperti suara Mama.",
       "Menelepon Mama di nomor yang biasa atau menanyakan kata sandi keluarga.",
-      "Meminta nama pemilik rekening kepada pengirim pesan.",
-      "Meneruskan pesan ke grup keluarga, lalu menunggu balasan."
+      "Meminta pengirim mengirim foto KTP Mama untuk membuktikan identitasnya.",
+      "Membalas pesan itu dan meminta Mama menjelaskan masalahnya lebih dulu."
     ],
     answer: 1,
-    explain: "AI dapat meniru suara seseorang dari video yang diunggah di media sosial. Selalu periksa melalui saluran lain sebelum mentransfer uang."
+    explain: "AI dapat meniru suara seseorang dari video yang diunggah di media sosial, dan foto KTP juga bisa dicuri. Selalu periksa melalui saluran lain sebelum mentransfer uang."
   },
   {
     q: "Sebuah video menampilkan Presiden yang mengumumkan bantuan uang tunai. Untuk menerimanya, Anda harus membayar biaya administrasi terlebih dahulu. Apa tanda bahaya terbesarnya?",
     options: [
-      "Kualitas videonya sangat jernih.",
-      "Video itu diunggah di media sosial.",
-      "Anda harus membayar terlebih dahulu untuk menerima bantuan.",
-      "Video itu membahas program pemerintah."
+      "Kualitas videonya sangat jernih dan suara Presiden terdengar sangat jelas.",
+      "Video itu dibagikan oleh banyak akun di berbagai media sosial sekaligus.",
+      "Anda harus membayar terlebih dahulu untuk dapat menerima bantuan tersebut.",
+      "Video itu menyebutkan nama program bantuan yang terdengar resmi."
     ],
     answer: 2,
     explain: "Modus ini sama dengan kasus video bantuan palsu pada Januari 2025. Warga diminta membayar biaya administrasi, padahal bantuan itu tidak pernah ada."
@@ -35,10 +35,10 @@ const questions = [
   {
     q: "Anda baru sadar telah mentransfer uang kepada penipu 20 menit yang lalu. Apa langkah pertama Anda?",
     options: [
-      "Segera melapor ke bank Anda dan melalui iasc.ojk.go.id.",
-      "Menunggu sampai besok untuk melihat apakah uangnya kembali.",
-      "Menceritakan kejadian itu di media sosial.",
-      "Mengirim pesan kepada penipu agar uangnya dikembalikan."
+      "Segera melapor ke bank Anda dan melalui situs iasc.ojk.go.id.",
+      "Menunggu satu hari untuk melihat apakah uangnya dikembalikan.",
+      "Mengunggah bukti transfer di media sosial agar orang lain waspada.",
+      "Menghubungi penipu dan meminta uang Anda segera dikembalikan."
     ],
     answer: 0,
     explain: "Uang hasil penipuan dapat dipindahkan dalam waktu kurang dari satu jam. Semakin cepat Anda melapor, semakin besar peluang uang Anda diselamatkan."
@@ -46,21 +46,21 @@ const questions = [
   {
     q: "Tiga hari sebelum pemilu, video mengejutkan tentang seorang calon menjadi viral di grup kelas Anda. Apa yang sebaiknya Anda lakukan?",
     options: [
-      "Membagikannya agar semua orang tahu.",
-      "Membalas di grup dengan pendapat pribadi.",
-      "Berhenti membaca semua berita politik.",
-      "Tidak membagikannya, lalu memeriksanya di cekfakta.com dan media berita terpercaya."
+      "Membagikannya ke grup lain agar lebih banyak orang mengetahuinya.",
+      "Membalas di grup dengan pendapat pribadi tentang calon tersebut.",
+      "Mempercayainya karena video itu sudah ditonton jutaan orang.",
+      "Tidak membagikannya dan memeriksanya dulu di cekfakta.com."
     ],
     answer: 3,
-    explain: "Menjelang pemilu, <em>deepfake</em> dapat dipakai untuk memengaruhi pilihan masyarakat. Periksa terlebih dahulu sebelum membagikan."
+    explain: "Menjelang pemilu, <em>deepfake</em> dapat dipakai untuk memengaruhi pilihan masyarakat. Video yang viral belum tentu benar, jadi periksa terlebih dahulu sebelum membagikan."
   },
   {
     q: "Foto seorang teman Anda diubah dengan AI menjadi foto tidak senonoh, lalu dikirim ke grup obrolan. Apa tindakan yang benar?",
     options: [
-      "Meneruskannya untuk memperingatkan orang lain.",
-      "Tidak menyebarkannya, lalu segera melapor kepada guru, orang tua, platform, atau aduankonten.id.",
-      "Menganggapnya sebagai candaan karena “hanya buatan AI”.",
-      "Keluar dari grup tanpa melakukan apa pun."
+      "Meneruskannya ke teman-teman lain sebagai peringatan agar mereka waspada.",
+      "Tidak menyebarkannya dan segera melapor ke guru atau aduankonten.id.",
+      "Menganggapnya sebagai candaan karena foto itu “hanya buatan AI”.",
+      "Keluar dari grup diam-diam tanpa memberi tahu siapa pun."
     ],
     answer: 1,
     explain: "Pada 2026, Pengadilan Negeri Semarang menjatuhkan hukuman satu tahun penjara kepada pembuat konten seperti ini. Korbannya adalah orang nyata yang mengalami dampak psikologis."
